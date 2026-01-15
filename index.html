@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>JHOGATECH | Soluciones Tecnológicas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Particles -->
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{ scroll-behavior:smooth; }
+
+body{
+    background:#020b24;
+    color:#fff;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:rgba(0,0,0,.6);
+    backdrop-filter:blur(10px);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    z-index:1000;
+}
+
+nav img{ height:80px; }
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:#00d4ff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+nav a:hover{ color:#fff; }
+
+/* HERO */
+#hero{
+    height:100vh;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+#particles-js{
+    position:absolute;
+    width:100%;
+    height:100%;
+    top:0;
+    left:0;
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.hero-content img{
+    width:240px;
+    margin-bottom:20px;
+    filter:drop-shadow(0 0 25px #00d4ff);
+}
+
+.hero-content h1{
+    font-size:3.2rem;
+    color:#00d4ff;
+}
+
+.hero-content p{
+    margin:15px 0;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 35px;
+    background:#00d4ff;
+    color:#000;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{ transform:scale(1.1); }
+
+/* SECTIONS */
+section{
+    padding:100px 10%;
+}
+
+section h2{
+    text-align:center;
+    color:#00d4ff;
+    margin-bottom:50px;
+    font-size:2.5rem;
+}
+
+/* NOSOTROS */
+.about-text{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    line-height:1.8;
+}
+
+.about-text p{
+    margin-bottom:20px;
+    color:#dcdcdc;
+}
+
+/* COUNTERS */
+.counters{
+    margin-top:50px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:30px;
+    text-align:center;
+}
+
+.counter{
+    font-size:3rem;
+    color:#00d4ff;
+    font-weight:700;
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#06164d;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:.4s;
+    transform-style:preserve-3d;
+}
+
+.card:hover{
+    transform:rotateY(10deg) scale(1.05);
+    background:#0a1f6b;
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#00d4ff;
+}
+
+/* FORM */
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+form input, form textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+}
+
+form button{
+    padding:15px;
+    background:#00d4ff;
+    border:none;
+    font-weight:600;
+    border-radius:50px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    background:#010818;
+    padding:25px;
+    text-align:center;
+    margin-top:50px;
+    border-top:1px solid rgba(255,255,255,.1);
+}
+
+footer p{
+    color:#aaa;
+    font-size:.9rem;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:#fff;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:600;
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.1);}
+    100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <img src="logo.png" alt="JHOGATECH">
+    <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<section id="hero">
+    <div id="particles-js"></div>
+    <div class="hero-content">
+        <img src="logo.png" alt="Logo JHOGATECH">
+        <h1>JHOGATECH</h1>
+        <p>Soluciones inteligentes en tecnología</p>
+        <a class="btn" href="https://wa.me/573188536184">Contáctanos por WhatsApp</a>
+    </div>
+</section>
+
+<section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+    <div class="about-text">
+        <p>
+            En <strong>JHOGATECH</strong> contamos con más de <strong>5 años de experiencia</strong>
+            brindando soluciones tecnológicas confiables para personas, emprendedores y empresas.
+        </p>
+        <p>
+            Nuestro objetivo es ayudar a optimizar, mantener y proteger los equipos de cómputo,
+            entendiendo que la tecnología es una herramienta clave para el crecimiento y la productividad.
+        </p>
+        <p>
+            Creemos en el crecimiento constante, la actualización continua y la atención personalizada.
+            Trabajamos con compromiso, transparencia y calidad, buscando convertirnos en tu aliado
+            tecnológico de confianza.
+        </p>
+    </div>
+
+    <div class="counters">
+        <div>
+            <div class="counter" data-target="500">0</div>
+            <p>Equipos reparados</p>
+        </div>
+        <div>
+            <div class="counter" data-target="300">0</div>
+            <p>Clientes satisfechos</p>
+        </div>
+        <div>
+            <div class="counter" data-target="5">0</div>
+            <p>Años de experiencia</p>
+        </div>
+    </div>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Mantenimiento Preventivo</h3>
+            <p>Previene fallas, mejora el rendimiento y alarga la vida útil de tus equipos.</p>
+        </div>
+        <div class="card">
+            <h3>Mantenimiento Correctivo</h3>
+            <p>Reparación profesional de hardware y software.</p>
+        </div>
+        <div class="card">
+            <h3>Servicios Empresariales</h3>
+            <p>Soporte TI, redes, backups y seguridad informática.</p>
+        </div>
+        <div class="card">
+            <h3>Venta de Accesorios</h3>
+            <p>Repuestos, periféricos y soluciones tecnológicas.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Regístrate y recibe promociones</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <textarea placeholder="¿Qué servicio necesitas?"></textarea>
+        <button>Registrarme</button>
+    </form>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> JHOGATECH. Todos los derechos reservados.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/573188536184">WhatsApp</a>
+
+<script>
+// YEAR
+document.getElementById("year").innerText = new Date().getFullYear();
+
+// PARTICLES
+particlesJS("particles-js",{
+  particles:{
+    number:{value:80},
+    color:{value:"#00d4ff"},
+    size:{value:3},
+    move:{speed:2}
+  }
+});
+
+// COUNTERS
+const counters = document.querySelectorAll('.counter');
+counters.forEach(counter=>{
+    const update=()=>{
+        const target=+counter.dataset.target;
+        const count=+counter.innerText;
+        const inc=target/100;
+        if(count<target){
+            counter.innerText=Math.ceil(count+inc);
+            setTimeout(update,30);
+        }else{
+            counter.innerText=target;
+        }
+    }
+    update();
+});
+</script>
+
+</body>
+</html>
